@@ -1,0 +1,19 @@
+import telebot
+
+bot = telebot.TeleBot("Token")
+
+@bot.message_handler(commands=['start'])
+def send_welcome(message):
+    bot.reply_to(message, "Привет! Я ТГ бот помогающий сортировать отходы.")
+
+@bot.message_handler(commands=["Пластик"])
+def send_plastik(message):
+     bot.reply_to(message, "Синий контейнер")
+
+@bot.message_handler(commands=["Органика"])
+def send_plastik(message):
+     bot.reply_to(message, "Коричневый контейнер")
+
+@bot.message_handler(commands=["Стекло"])
+def send_plastik(message):
+     bot.reply_to(message, "Зелёный контейнер)
